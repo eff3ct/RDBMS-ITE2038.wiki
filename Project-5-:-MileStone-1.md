@@ -10,8 +10,8 @@ Thank you. :)
 # Project 5 : MileStone 1
 ---
 ## Overall structure of current implementation.
-![image](uploads/673c992a444fe08f953780ef30775f06/image.png)
-![image](uploads/a37760b1e6cf84a2d664c4f7a031c2e0/image.png)
+![image](https://user-images.githubusercontent.com/25074844/210176903-afe9e770-8feb-47d2-840e-fab4ac0570fb.png)
+![image](https://user-images.githubusercontent.com/25074844/210176905-2efa4d14-2603-4138-b6f6-d839507ad806.png)
 
 ---
 ## Lock Mode
